@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.storage/
+*.log
+*.pcap*
+*.zip
+*.tar.gz
+secrets.yaml
+options.json
+provisioning.json

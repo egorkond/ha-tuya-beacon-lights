@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Подключение к Tuya Beacon Bridge",
+        "description": "Сначала настройте и запустите локальный мост Tuya Beacon Bridge.",
+        "data": {
+          "name": "Название лампы",
+          "power_only": "Только включение и выключение (без RGB и яркости)",
+          "base_url": "Адрес моста",
+          "api_token": "Токен API моста"
+        }
+      }
+    },
+    "error": {"cannot_connect": "Проверьте адрес моста и токен API"},
+    "abort": {"already_configured": "Эта лампа уже добавлена"}
+  }
+}
